@@ -1,0 +1,17 @@
+LA CHAMPIONS LEAGUE DU BAR DE LOLO — 2026
+
+index.html : calendrier original (non verrouillé)
+challengers.html : cartes avec photos et zoom, sans attributs de dégustation
+classement.html : classement officiel sur 100 et tableau final automatique
+gestion-resultats.html : formulaire de saisie des notes et scores
+resultats.json : données officielles partagées par tous les visiteurs
+
+MISE A JOUR : ouvrir gestion-resultats.html depuis le site publié, saisir les notes, télécharger resultats.json. Remplacer ce fichier dans votre dossier local du site, puis redéployer LE DOSSIER COMPLET sur votre projet Netlify existant. Une simple saisie sur la page ne modifie PAS le serveur.
+
+IMPORTANT : gestion-resultats.html est accessible publiquement si son URL est connue, mais ne permet pas de modifier le site en ligne. Les résultats ne sont publiés que par un nouveau déploiement.
+
+QUALIFICATIONS : 8 meilleures notes, égalités à départager manuellement. Le tableau automatique suit l’ordre des notes; en cas d’égalité, saisir les numéros de tous les ex æquo dans le champ de départage de gestion-resultats.html avant publication. Quarts : 1-8, 4-5, 2-7, 3-6. Demi : Q1/Q2 et Q3/Q4.
+
+MISE À JOUR : 5 critères notés chacun de 0 à 20 : Nez, Bouche, Équilibre, Finale, Complexité. Le total /100 est calculé automatiquement. Une fiche partiellement remplie n'est pas publiable. Départage manuel des ex æquo.
+
+MISE À JOUR : classement avec drapeaux des territoires/pays (drapeau français pour Normandie/Lorraine) ; cases 1-16 remélangées avec un tirage fixe commun ; 24 cases déverrouillées à partir de leur date en décembre 2026 selon l’horloge locale de l’appareil. Le verrouillage côté navigateur n’est pas une sécurité anti-triche : changer la date de l’appareil ou inspecter le code peut contourner la restriction. Les pages Challengers et Classement restent accessibles directement.

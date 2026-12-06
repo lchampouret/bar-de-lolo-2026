@@ -1,0 +1,49 @@
+{
+  "notes": {
+    "16": {
+      "nez": 16,
+      "bouche": 16,
+      "equilibre": 15,
+      "finale": 16,
+      "complexite": 15
+    },
+    "11": {
+      "nez": 15,
+      "bouche": 16,
+      "equilibre": 15,
+      "finale": 17,
+      "complexite": 11
+    },
+    "6": {
+      "nez": 13,
+      "bouche": 12,
+      "equilibre": 12,
+      "finale": 12,
+      "complexite": 13
+    },
+    "1": {
+      "nez": 16,
+      "bouche": 16,
+      "equilibre": 15,
+      "finale": 16,
+      "complexite": 16
+    },
+    "10": {
+      "nez": 17,
+      "bouche": 18,
+      "equilibre": 17,
+      "finale": 18,
+      "complexite": 15
+    },
+    "7": {
+      "nez": 18,
+      "bouche": 19,
+      "equilibre": 18,
+      "finale": 17,
+      "complexite": 17
+    }
+  },
+  "matches": {},
+  "tieOrder": [],
+  "updated": "06 décembre 2026"
+}
