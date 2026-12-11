@@ -69,9 +69,16 @@
       "equilibre": 16,
       "finale": 16,
       "complexite": 15
+    },
+    "12": {
+      "nez": 16,
+      "bouche": 15,
+      "equilibre": 16,
+      "finale": 15,
+      "complexite": 15
     }
   },
   "matches": {},
   "tieOrder": [],
-  "updated": "10 décembre 2026"
+  "updated": "11 décembre 2026"
 }
