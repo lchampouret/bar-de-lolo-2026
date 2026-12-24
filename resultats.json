@@ -1,26 +1,5 @@
 {
   "notes": {
-    "16": {
-      "nez": 16,
-      "bouche": 16,
-      "equilibre": 15,
-      "finale": 16,
-      "complexite": 15
-    },
-    "11": {
-      "nez": 15,
-      "bouche": 16,
-      "equilibre": 15,
-      "finale": 17,
-      "complexite": 11
-    },
-    "6": {
-      "nez": 13,
-      "bouche": 12,
-      "equilibre": 12,
-      "finale": 12,
-      "complexite": 13
-    },
     "1": {
       "nez": 16,
       "bouche": 16,
@@ -28,12 +7,40 @@
       "finale": 16,
       "complexite": 16
     },
-    "10": {
+    "2": {
+      "nez": 15,
+      "bouche": 15,
+      "equilibre": 14,
+      "finale": 15,
+      "complexite": 14
+    },
+    "3": {
       "nez": 17,
-      "bouche": 18,
-      "equilibre": 17,
-      "finale": 18,
+      "bouche": 16,
+      "equilibre": 16,
+      "finale": 15,
       "complexite": 15
+    },
+    "4": {
+      "nez": 16,
+      "bouche": 17,
+      "equilibre": 16,
+      "finale": 15,
+      "complexite": 16
+    },
+    "5": {
+      "nez": 17,
+      "bouche": 17,
+      "equilibre": 16,
+      "finale": 16,
+      "complexite": 16
+    },
+    "6": {
+      "nez": 13,
+      "bouche": 12,
+      "equilibre": 12,
+      "finale": 12,
+      "complexite": 13
     },
     "7": {
       "nez": 18,
@@ -56,19 +63,19 @@
       "finale": 15,
       "complexite": 15
     },
-    "2": {
-      "nez": 15,
-      "bouche": 15,
-      "equilibre": 14,
-      "finale": 15,
-      "complexite": 14
-    },
-    "13": {
+    "10": {
       "nez": 17,
-      "bouche": 17,
-      "equilibre": 16,
-      "finale": 16,
+      "bouche": 18,
+      "equilibre": 17,
+      "finale": 18,
       "complexite": 15
+    },
+    "11": {
+      "nez": 15,
+      "bouche": 16,
+      "equilibre": 15,
+      "finale": 17,
+      "complexite": 11
     },
     "12": {
       "nez": 16,
@@ -77,26 +84,19 @@
       "finale": 15,
       "complexite": 15
     },
-    "5": {
+    "13": {
       "nez": 17,
       "bouche": 17,
       "equilibre": 16,
       "finale": 16,
-      "complexite": 16
-    },
-    "3": {
-      "nez": 17,
-      "bouche": 16,
-      "equilibre": 16,
-      "finale": 15,
       "complexite": 15
     },
-    "4": {
-      "nez": 16,
-      "bouche": 17,
-      "equilibre": 16,
-      "finale": 15,
-      "complexite": 16
+    "14": {
+      "nez": 15,
+      "bouche": 15,
+      "equilibre": 15,
+      "finale": 14,
+      "complexite": 14
     },
     "15": {
       "nez": 18,
@@ -105,12 +105,12 @@
       "finale": 18,
       "complexite": 18
     },
-    "14": {
-      "nez": 15,
-      "bouche": 15,
+    "16": {
+      "nez": 16,
+      "bouche": 16,
       "equilibre": 15,
-      "finale": 14,
-      "complexite": 14
+      "finale": 16,
+      "complexite": 15
     }
   },
   "matches": {
@@ -133,6 +133,14 @@
     "D1": {
       "a": 2,
       "b": 4
+    },
+    "D2": {
+      "a": 2,
+      "b": 3
+    },
+    "P": {
+      "a": 2,
+      "b": 4
     }
   },
   "tieOrder": [
@@ -143,5 +151,5 @@
     2,
     14
   ],
-  "updated": "21 décembre 2026"
+  "updated": "23 décembre 2026"
 }
